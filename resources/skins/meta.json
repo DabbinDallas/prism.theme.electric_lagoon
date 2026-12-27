@@ -1,5 +1,7 @@
 {
-    "skin_name": "Electric Lagoon",
-    "version": "1.0.0",
-    "author": "SpeedyEggbert"
+  "skin_name": "Electric Lagoon",
+  "version": "1.0.0",
+  "author": "DabbinDallas+GoldenFreddy0703",
+  "update_directory": "https://github.com/DabbinDallas/prism.theme.electric_lagoon/zipball/main/",
+  "remote_meta": "https://raw.githubusercontent.com/DabbinDallas/prism.theme.electric_lagoon/main/resources/skins/meta.json"
 }
