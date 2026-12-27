@@ -3,7 +3,12 @@
 The Prism addon and Default theme used for the creation of this theme were made by Goldenfreddy0703.
 
 - Prism: https://github.com/Goldenfreddy0703/Prism
-- Prism licence: GPL-3.0
+- Prism license: GPL-3.0
+
+The Color Palette was generated using the Color Palette Generator by ColorKit
+
+- ColorKit: https://colorkit.co
+- Licenses: https://colorkit.co/licenses/
 
 ## Files copied from the Default Prism Theme
 
