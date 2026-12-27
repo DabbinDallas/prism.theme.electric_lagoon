@@ -37,7 +37,7 @@ Then pick the theme in **Prism → Tools → Theme Manager**. To go back, pick *
 
 ## Credits
 
-- Goldenfreddy0703 for the default theme and laying out the color codes so i can easily what to change. See [CREDITS.md](CREDITS.md).
+- Goldenfreddy0703 for the default theme and laying out the color codes so i can easily find what to change. See [CREDITS.md](CREDITS.md).
 - Drinfernoo and SerpentDrago for PrismTheme-PrismMod-Full, which the first Prism themes were based on.
 
 This theme is not made or supported by the makers of Kodi.
